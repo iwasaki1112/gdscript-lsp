@@ -1,0 +1,18 @@
+{
+  "name": "iwasaki1112",
+  "owner": {
+    "name": "iwasaki1112"
+  },
+  "metadata": {
+    "description": "GDScript plugins for Claude Code",
+    "homepage": "https://github.com/iwasaki1112/gdscript-lsp"
+  },
+  "plugins": [
+    {
+      "name": "gdscript-lsp",
+      "version": "1.0.0",
+      "source": "./plugin",
+      "description": "GDScript Language Server for Godot 4.x - Provides code intelligence for .gd files"
+    }
+  ]
+}
