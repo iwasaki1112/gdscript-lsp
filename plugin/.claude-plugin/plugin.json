@@ -7,10 +7,7 @@
     "url": "https://github.com/iwasaki1112"
   },
   "homepage": "https://github.com/iwasaki1112/gdscript-lsp",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/iwasaki1112/gdscript-lsp.git"
-  },
+  "repository": "https://github.com/iwasaki1112/gdscript-lsp",
   "license": "MIT",
   "lspServers": {
     "gdscript": {
