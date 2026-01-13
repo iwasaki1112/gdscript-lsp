@@ -1,0 +1,24 @@
+{
+  "name": "gdscript-lsp",
+  "version": "1.0.0",
+  "description": "GDScript Language Server for Claude Code - Provides code intelligence for Godot 4.x .gd files",
+  "author": {
+    "name": "iwasaki1112",
+    "url": "https://github.com/iwasaki1112"
+  },
+  "homepage": "https://github.com/iwasaki1112/gdscript-lsp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iwasaki1112/gdscript-lsp.git"
+  },
+  "license": "MIT",
+  "lspServers": {
+    "gdscript": {
+      "command": "socat",
+      "args": ["STDIO", "TCP:localhost:6005"],
+      "extensionToLanguage": {
+        ".gd": "gdscript"
+      }
+    }
+  }
+}
